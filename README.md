@@ -11,3 +11,4 @@ A static website: plain HTML, CSS and JavaScript. No build step and nothing to i
 **Put it online:** upload everything in this folder, keeping the `img` folder as it is.
 - Hostinger: File Manager, then `public_html`
 - GitHub Pages: push the files to a repository, then Settings, Pages, deploy from the main branch
+# sham-portfolio
